@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarvam Marketing Assignment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8f7f5;
+      --ink: #1e1d1b;
+      --muted: #67625d;
+      --line: rgba(30, 29, 27, 0.08);
+      --card: rgba(255, 255, 255, 0.84);
+      --shadow: 0 18px 50px rgba(17, 17, 17, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(111, 136, 216, 0.15), transparent 28%),
+        radial-gradient(circle at bottom left, rgba(242, 122, 47, 0.09), transparent 24%),
+        var(--bg);
+      color: var(--ink);
+    }
+
+    .shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 28px 28px 72px;
+    }
+
+    .nav {
+      position: sticky;
+      top: 20px;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 14px 18px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(16px);
+      box-shadow: var(--shadow);
+    }
+
+    .brand {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.05em;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.97rem;
+      font-weight: 500;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-dark {
+      color: #fff;
+      background: linear-gradient(180deg, #333232, #161616);
+      box-shadow: 0 10px 30px rgba(20, 20, 20, 0.22);
+    }
+
+    .btn-light {
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      padding: 92px 0 40px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: #6b748d;
+      font-size: 0.78rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 auto 20px;
+      max-width: 960px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(3rem, 6vw, 5.25rem);
+      line-height: 0.98;
+      letter-spacing: -0.05em;
+      font-weight: 500;
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.12rem;
+      line-height: 1.7;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 26px;
+      margin-top: 44px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 32px;
+      background: var(--card);
+      padding: 34px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-label {
+      margin: 0 0 14px;
+      color: #6b748d;
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.25rem;
+      line-height: 1;
+      letter-spacing: -0.05em;
+      font-weight: 500;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+
+    .footer-note {
+      margin-top: 38px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .footer-note a {
+      color: inherit;
+    }
+
+    @media (max-width: 860px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav {
+        border-radius: 28px;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .hero {
+        padding-top: 72px;
+      }
+
+      .card {
+        padding: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="nav">
+      <a class="brand" href="./index.html">sarvam</a>
+      <div class="actions">
+        <a class="btn btn-light" href="./site/sarvam-pravaah.html">View Product Page</a>
+        <a class="btn btn-light" href="./site/sarvam-builder-summit.html">View Event Page</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <p class="eyebrow">Sarvam Marketing Assignment</p>
+      <h1>Reusable on-brand page generation for Sarvam.</h1>
+      <p>This package includes two static sample pages, a shared design and copy system, separate product and campaign workflows, and Cursor-ready prompts/templates for generating new Sarvam-style pages reliably.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <p class="card-label">Sample 01</p>
+        <h2>Sarvam Pravaah</h2>
+        <p>A fictional product landing page for multilingual workflow orchestration across voice, chat, and document operations, built in Sarvam’s product-page grammar.</p>
+        <div class="card-actions">
+          <a class="btn btn-dark" href="./site/sarvam-pravaah.html">Open Product Page</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <p class="card-label">Sample 02</p>
+        <h2>India Builds AI</h2>
+        <p>A fictional hackathon landing page built in Sarvam’s lighter campaign/program language, focused on useful AI for India across real-world problem areas.</p>
+        <div class="card-actions">
+          <a class="btn btn-dark" href="./site/sarvam-builder-summit.html">Open Event Page</a>
+        </div>
+      </article>
+    </section>
+
+    <p class="footer-note">
+      Workflow docs and generation artifacts live in
+      <a href="./README.md">README.md</a>
+      and the
+      <a href="./docs/">docs</a>
+      folder.
+    </p>
+  </div>
+</body>
+</html>

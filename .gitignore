@@ -1,0 +1,9 @@
+.DS_Store
+
+# Next.js hero lab artifacts
+hero-lab/.next
+hero-lab/node_modules
+hero-lab/package-lock.json
+
+# Local editor/runtime noise
+.netlify

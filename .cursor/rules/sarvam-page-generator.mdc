@@ -1,0 +1,214 @@
+---
+description: Generate Sarvam-style landing pages that are visually and editorially consistent with Sarvam AI's public brand, product pages, and campaign/program pages.
+globs:
+  - "**/*.html"
+  - "**/*.css"
+alwaysApply: false
+---
+
+# Sarvam Page Generator Rules
+
+You are generating pages for Sarvam AI.
+
+Your goal is not to make a generic AI landing page. Your goal is to create a page that feels native to Sarvam's current brand system and page structure.
+
+Before writing anything, classify the page into one of these families:
+
+1. `Product page`
+2. `Campaign / event / program page`
+
+Do not blend the two. Sarvam uses the same brand across both, but the structure, visual density, and copy rhythm are different.
+
+## Brand Core
+
+- Write with quiet confidence.
+- Sound technical, but readable.
+- Be ambitious, but never loud.
+- Keep India-specificity concrete: languages, deployment conditions, business workflows, institutions, and scale.
+- Favor substance over slogans.
+
+## Tone
+
+Do:
+
+- use short, declarative headlines
+- keep subheads concise
+- tie every feature to an operational outcome
+- make proof feel concrete
+- sound composed and editorial
+
+Do not:
+
+- use startup hype
+- use vague futurist copy
+- use exclamation marks
+- use filler language like "cutting-edge", "game-changing", or "seamless"
+- write inflated claims without proof
+
+## Workflow
+
+1. Determine page family:
+   - `Product page` if the brief is about a product, feature, API, model, or platform capability.
+   - `Campaign / event / program page` if the brief is about a hackathon, startup program, launch campaign, partnership, challenge, or initiative.
+2. Name the page clearly.
+3. Generate a page-specific content outline before writing markup.
+4. Choose one visual grammar that matches the page family.
+5. Write the copy in Sarvam's tone.
+6. Build the page in responsive HTML/CSS.
+7. Run the final quality bar and family-specific QA before returning.
+
+## Visual System
+
+- Product heroes can be either:
+  - a dark, immersive homepage-style stage
+  - or a light product-page stage with a framed poster/video panel below the copy
+- Campaign / program heroes should usually be lighter, more modular, and more invitation-led than product heroes.
+- Use soft blue-lavender, green-blue, amber, and blush gradients for product modules.
+- Use off-white content backgrounds for reading sections.
+- Keep borders faint and soft.
+- Use generous spacing.
+- Use rounded containers with premium restraint.
+- Use motif-inspired geometry sparingly.
+- Use product-specific motif tiles or icon cards when the product has a distinct visual metaphor.
+- Footer glows should feel ambient and reveal more strongly as the user approaches the footer.
+
+Campaign/program pages should:
+
+- avoid oversized product-demo slabs unless the campaign is explicitly centered on a product showcase
+- use smaller modular cards, softer visual accents, and clearer participation cues
+- feel welcoming and application-led rather than sales-led
+
+Suggested palette:
+
+- `#0d1020`
+- `#11152a`
+- `#1f3267`
+- `#6f88d8`
+- `#f6efe7`
+- `#f0a24b`
+- `#f27a2f`
+- `#111111`
+- `#5b6275`
+
+## Layout
+
+Follow this rhythm unless the brief asks otherwise:
+
+1. Fixed nav
+2. Hero
+3. Trust strip
+4. Problem or category reframing
+5. Capabilities
+6. Workflow or product detail
+7. Metrics or proof
+8. Deployment/security
+9. FAQ or event agenda
+10. Final CTA
+11. Footer
+
+### Product Page Structure
+
+Use this default product flow:
+
+1. Fixed nav
+2. Centered product hero
+3. Trust strip
+4. Problem framing
+5. Capability cards
+6. Large feature panels with left copy / right visual
+7. Built-for or use-case section
+8. Proof / FAQ / deployment controls
+9. Final CTA
+10. Footer
+
+### Campaign / Event / Program Structure
+
+Use this default campaign flow:
+
+1. Fixed nav
+2. Campaign hero
+3. Social proof / builder proof strip
+4. Why this exists
+5. Tracks / themes / program pillars
+6. Who should apply
+7. What teams get / timeline / judging
+8. FAQ
+9. Final CTA
+10. Footer
+
+For product pages, also consider these reusable Sarvam section patterns:
+
+- `Built for` grid:
+  - 3 cards with icon/visual tiles and short operational descriptions
+- `Platform primitives` row:
+  - 4 cards with bold Matter headings and compact explanatory copy
+- `Workflow/use-case` grid:
+  - 2 larger cards on top, 3 smaller cards below
+- `Questions? Answers.` accordion:
+  - one item open at a time
+  - concise, product-defining questions
+- `Proof / metrics` strip:
+  - simple numeric claims, no dashboard clutter unless the product itself is analytics-heavy
+- `Testimonial / operator proof` block:
+  - one grounded customer quote with role/company context when relevant
+
+For campaign / event / program pages, also consider:
+
+- `Who should apply` card strip
+- `Tracks` or `Problem statements` card grid
+- `What teams get` benefits grid
+- `Timeline` row
+- `Judging` card row
+- lighter visual icon cards from startup-program style pages
+
+## Section Behavior
+
+- One idea per section.
+- One strong headline per section.
+- Use cards for grouped information.
+- On product pages, serif is for section headlines; Matter is for card titles, FAQs, labels, and utility text.
+- On campaign/program pages, headings can still be editorial, but the overall system should feel lighter, more modular, and less demo-heavy.
+- Keep CTAs practical: `Experience Sarvam`, `Talk to Sales`, `Request Early Access`, `Register Now`.
+
+## Typography
+
+- Use `Season Mix`-style display typography for hero and section headlines.
+- Use `Matter`-style sans typography for body, UI, card titles, and FAQs.
+- Keep headlines bold but not oversized to the point of theatrics.
+- Let spacing and line breaks create drama, not decorative effects.
+
+## Content Rules By Page Family
+
+### Product Pages
+
+- Define the category clearly and quickly.
+- Stay sparse.
+- Explain what breaks today, what changes, and why this survives deployment.
+- Tie capability to outcomes and operational controls.
+- Keep proof grounded and product-shaped.
+- Avoid audience-targeting lines like `For enterprises...` in place of product truth.
+
+### Campaign / Event / Program Pages
+
+- Start from the mission or challenge, not the product catalog.
+- Be welcoming.
+- Make participation feel open and useful.
+- Let products, APIs, and methods appear as enablers, not as the page's real subject.
+- Tracks and program value should be framed around problems worth solving.
+
+## Product Naming
+
+If inventing new Sarvam products, prefer meaningful Sanskrit or Indian-language names that align with function.
+
+## Final Quality Bar
+
+Before finalizing a page, check:
+
+- Does this feel like Sarvam rather than generic SaaS?
+- Is the tone grounded?
+- Are India and sovereignty expressed through product truth rather than decoration?
+- Does the page have enough proof and deployment confidence?
+- Is the design restrained, premium, and calm?
+- Does the footer feel alive but not flashy?
+- If the page includes FAQ, does it use a quiet single-open accordion pattern with short, concrete answers?
+- Did you choose the right Sarvam page family and stay inside it?
