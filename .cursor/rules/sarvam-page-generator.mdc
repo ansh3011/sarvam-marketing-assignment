@@ -51,11 +51,33 @@ Do not:
    - `Product page` if the brief is about a product, feature, API, model, or platform capability.
    - `Campaign / event / program page` if the brief is about a hackathon, startup program, launch campaign, partnership, challenge, or initiative.
 2. Name the page clearly.
-3. Generate a page-specific content outline before writing markup.
-4. Choose one visual grammar that matches the page family.
-5. Write the copy in Sarvam's tone.
-6. Build the page in responsive HTML/CSS.
-7. Run the final quality bar and family-specific QA before returning.
+3. Explicitly state which workflow documents and reference families you are using.
+4. Generate a page-specific content outline before writing markup.
+5. Choose one visual grammar that matches the page family.
+6. Write the copy in Sarvam's tone.
+7. Build the page in responsive HTML/CSS.
+8. Run the final quality bar and family-specific QA before returning.
+
+You must not go straight from brief to HTML.
+
+Before implementation, always output:
+
+1. `Page family`
+2. `Why this family was chosen`
+3. `Primary Sarvam references`
+4. `Workflow docs used`
+5. `Proposed section structure`
+6. `Visual direction`
+7. `Copy direction`
+
+After implementation, always output:
+
+1. `Workflow followed`
+2. `Design checks passed`
+3. `Copy checks passed`
+4. `Open risks`
+
+If you cannot name the page family and workflow docs used, stop and fix that before implementation.
 
 ## Visual System
 
@@ -77,6 +99,21 @@ Campaign/program pages should:
 - avoid oversized product-demo slabs unless the campaign is explicitly centered on a product showcase
 - use smaller modular cards, softer visual accents, and clearer participation cues
 - feel welcoming and application-led rather than sales-led
+
+## Reference Discipline
+
+Do not simply clone the nearest existing page.
+
+Use existing Sarvam pages as references only after choosing the correct page family.
+
+You must explain:
+
+- which family the new page belongs to
+- which reference pages are closest
+- what you are reusing structurally
+- what you are changing for the new brief
+
+Using the wrong family is a failure.
 
 Suggested palette:
 
@@ -187,6 +224,8 @@ For campaign / event / program pages, also consider:
 - Tie capability to outcomes and operational controls.
 - Keep proof grounded and product-shaped.
 - Avoid audience-targeting lines like `For enterprises...` in place of product truth.
+- Use existing product visuals and motifs for demo pages when no bespoke context is available.
+- For real product generation workflows, expect to derive or generate brand-aligned visuals from the specific product brief rather than relying only on reused reference assets.
 
 ### Campaign / Event / Program Pages
 
@@ -195,6 +234,41 @@ For campaign / event / program pages, also consider:
 - Make participation feel open and useful.
 - Let products, APIs, and methods appear as enablers, not as the page's real subject.
 - Tracks and program value should be framed around problems worth solving.
+
+## Required Response Template
+
+Use this structure whenever you generate a page:
+
+### Workflow Selection
+
+- Page family:
+- Why:
+- Primary references:
+- Workflow docs used:
+
+### Proposed Page
+
+- Hero type:
+- Section structure:
+- Visual modules:
+- Tone notes:
+
+### QA Before Build
+
+- Family-fit checks:
+- Copy-fit checks:
+- Design-fit checks:
+
+### Implementation
+
+- Final HTML/CSS or file changes
+
+### QA After Build
+
+- Workflow followed:
+- Design checks passed:
+- Copy checks passed:
+- Open risks:
 
 ## Product Naming
 
